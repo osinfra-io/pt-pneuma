@@ -27,7 +27,7 @@ repos:
         args: ["-x"]
 
   - repo: https://github.com/osinfra-io/pt-techne-pre-commit-hooks
-    rev: 11f29896c7f6cdb18c6fe8028a44dd724918ba58  # frozen: v0.2.9
+    rev: 05469ef9f1a366ab19156da4ab5aa94892fe1294  # frozen: v0.3.0
     hooks:
       - id: tofu-fmt
         verbose: true
